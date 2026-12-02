@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <title>Ivan Corbacho Fuerte · Staff Software Engineer</title>
+  <meta name="description" content="Ivan Corbacho Fuerte, Staff Software Engineer building real-time, event-driven backend systems with Java, Spring Boot, Kafka and Kubernetes. Career, projects and teaching.">
+  <meta name="author" content="Ivan Corbacho Fuerte">
+  <link rel="canonical" href="https://ivanc320.github.io/portfolio/">
+  <meta name="theme-color" content="#faf6f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16120f" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ivan Corbacho Fuerte · Staff Software Engineer">
+  <meta property="og:description" content="Backend engineer building real-time, event-driven systems. Career, side projects and teaching.">
+  <meta property="og:url" content="https://ivanc320.github.io/portfolio/">
+  <meta property="og:image" content="https://ivanc320.github.io/portfolio/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme-init.js"></script>
+  <script src="i18n.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#about">
+        <img src="assets/avatar.svg" alt="" width="32" height="32">
+        <span>Ivan Corbacho</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-i18n-aria="menuAria" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-i18n="navAbout">About</a></li>
+        <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#teaching" data-i18n="navTeaching">Teaching</a></li>
+        <li><a href="#education" data-i18n="navEducation">Education</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" data-i18n-aria="langAria" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="es" aria-pressed="false">ES</button>
+        </div>
+        <button class="icon-btn theme-toggle" type="button" data-i18n-aria="themeAria" aria-label="Switch between light and dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="assets/cv-ivan-corbacho.pdf" download data-i18n="cvButton">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ABOUT -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="badge" data-i18n="heroBadge">Staff Software Engineer · FDJ United</p>
+          <h1>Ivan Corbacho Fuerte</h1>
+          <p class="typed-line" aria-live="off">
+            <span class="sr-only" data-i18n="typedSr">Backend engineer, tech lead and teacher</span>
+            <span class="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p data-i18n="heroP1">I'm a backend engineer with 8+ years building systems in Java and Spring Boot. Since 2023 I've helped build FDJ United's in-house, real-time sports pricing platform, from its first two components to an event-driven platform of microservices that prices pre-game and in-play football and is now live in several European markets.</p>
+          <p data-i18n="heroP2">Today I lead technical direction across two squads: I propose and challenge architecture, onboard every new engineer, and work side by side with the Quant team on every new market and sport.</p>
+          <p data-i18n="heroP3">Outside work I build my own products and teach Scala and Apache Spark at KeepCoding.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="heroCta1">See my projects</a>
+            <a class="btn btn-ghost" href="assets/cv-ivan-corbacho.pdf" download data-i18n="heroCta2">Download CV</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img class="avatar" src="assets/avatar.svg" alt="Ivan Corbacho Fuerte avatar" width="220" height="220">
+          <p class="hero-card-caption" data-i18n="heroCaption">Staff Software Engineer · Spain</p>
+          <ul class="social">
+            <li><a href="https://www.linkedin.com/in/ivancorbachofuerte/" rel="noopener" target="_blank" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.06 3.8-2.06 4.06 0 4.84 2.6 4.84 6V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.32-1.96 2.7V21h-4z"/></svg>
+            </a></li>
+            <li><a href="https://github.com/ivanc320" rel="noopener" target="_blank" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            </a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="expEyebrow">Career journey</p>
+        <h2 data-i18n="expTitle">Professional experience</h2>
+        <p class="section-intro" data-i18n="expIntro">From integrating with external sportsbook providers to helping build the in-house platform that replaced them.</p>
+
+        <ol class="timeline">
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expKps1Date">May 2025 – Present</span><span>Gibraltar</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expKps1Role">Staff Software Engineer</span> <span class="at">· Kindred Pricing System</span></h3>
+              <p class="company" data-i18n="company">FDJ United (formerly Kindred Group)</p>
+              <ul>
+                <li data-i18n="expKps1b1">Promoted to Staff when both previous staff engineers left and the team was down to one junior engineer and me; kept the platform running and growing while the team was rebuilt.</li>
+                <li data-i18n="expKps1b2">Lead technical direction across two squads: propose and challenge architecture designs, and contribute to technical feasibility studies and business goals.</li>
+                <li data-i18n="expKps1b3">Main domain expert: onboard every new engineer and explain the pricing domain to business stakeholders and the architect.</li>
+                <li data-i18n="expKps1b4">Own the engineering side of every new market and sport with the Quant team, from market mapping to production support; incident management and third-line support.</li>
+                <li data-i18n="expKps1b5">AI-assisted delivery: validated an AI-driven Java 25 / Spring Boot 4 migration and I'm building an AI agent for pull request reviews in GitLab CI.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expKps2Date">Jan 2023 – May 2025</span><span>Gibraltar</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expSenior">Senior Software Engineer</span> <span class="at">· Kindred Pricing System</span></h3>
+              <p class="company" data-i18n="company">FDJ United (formerly Kindred Group)</p>
+              <ul>
+                <li data-i18n="expKps2b1">Joined the in-house pricing platform when it had only two components; became a main contributor to the core pipeline: feed ingestion, live match state, pre-game and in-play model fitting, Bet Builder pricing and settlement.</li>
+                <li data-i18n="expKps2b2">Integrated live match data from four providers (RunningBall, Opta, BetRadar, BetGenius) to drive in-play pricing.</li>
+                <li data-i18n="expKps2b3">Connected Java services to Python quant models (Poisson, bivariate and simulation-based multiples) over gRPC and Protobuf, and designed the Bet Builder caching layer (Memcached, Resilience4j).</li>
+                <li data-i18n="expKps2b4">Improved throughput and observability with parallel Kafka consumers, batch persistence and OpenTelemetry tracing.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expSpdDate">May 2021 – Jan 2023</span><span>Gibraltar</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expSenior">Senior Software Engineer</span> <span class="at" data-i18n="expSpdTeam">· Sportsbook Integration</span></h3>
+              <p class="company" data-i18n="company">FDJ United (formerly Kindred Group)</p>
+              <ul>
+                <li data-i18n="expSpdb1">Built and maintained the integration services between customer-facing products and Kambi, the external sportsbook provider, including API contract negotiations and backward compatibility.</li>
+                <li data-i18n="expSpdb2">Developed Spring Boot microservices on Oracle for betting, withdrawals and refunds; team point of contact for third-line production support.</li>
+                <li data-i18n="expSpdb3">Led the Java 8 → 17 upgrade and ran performance tests for production readiness and capacity planning.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expKcDate">Nov 2025 – Present</span><span data-i18n="remote">Remote</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expKcRole">Part-time Instructor</span> <span class="at">· KeepCoding</span></h3>
+              <p data-i18n-html="expKcText">Teach the Big Data Processing module (Scala and Apache Spark) in the Big Data, AI &amp; ML Bootcamp. <a href="#teaching">More in Teaching</a>.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expIndizenDate">Nov 2020 – May 2021</span><span>Málaga</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expIndizenRole">Java Software Engineer</span> <span class="at">· Indizen Scalian Group</span></h3>
+              <p data-i18n="expIndizenText">Backend microservices in Java and Spring Boot for a bank's mortgage operations platform, including eligibility rules for mortgage applications.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-meta"><span data-i18n="expIndraDate">Jun 2018 – Nov 2020</span><span>Málaga</span></div>
+            <div class="tl-body">
+              <h3><span data-i18n="expIndraRole">Junior Java Engineer</span> <span class="at">· Indra</span></h3>
+              <p data-i18n="expIndraText">Backend and SOAP/REST services for a global online train-ticketing system, including a payment gateway for Visa, Mastercard, MADA and SADAD.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n="projEyebrow">Selected work</p>
+        <h2 data-i18n="projTitle">Personal projects</h2>
+        <p class="section-intro" data-i18n="projIntro">Things I design, build and ship on my own time.</p>
+
+        <article class="project">
+          <div class="project-media">
+            <img class="shot shot-light" src="assets/matricula-cero-light.jpg" alt="Matrícula Cero in light mode: a Spanish licence plate, its four digits and the operator buttons" width="800" height="880" loading="lazy">
+            <img class="shot shot-dark" src="assets/matricula-cero-dark.jpg" alt="Matrícula Cero in dark mode" width="800" height="880" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>Matrícula Cero</h3>
+              <span class="status status-live" data-i18n="statusLive">Live</span>
+            </div>
+            <p data-i18n="mcSummary">A number puzzle built around Spanish licence plates: combine the plate's digits with + − × ÷ until you end on exactly 0. About 1 plate in 10 has no solution, and you win by calling it impossible.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>i18n ES/EN</li><li>CSP</li>
+            </ul>
+            <details>
+              <summary data-i18n="details">Details</summary>
+              <ul>
+                <li data-i18n="mcD1">Puzzle engine: a recursive search with memoization checks every plate, so each puzzle is either solvable or deliberately impossible, and a solution can always be shown (7-number mode in a few milliseconds).</li>
+                <li data-i18n="mcD2">Rules tuned with data: only 3,561 of the 6,561 digit combinations stay solvable once 0 is restricted to the last step, so impossible plates are chosen on purpose.</li>
+                <li data-i18n="mcD3">No frameworks, no build step and no backend; Spanish and English with a small custom translation system.</li>
+                <li data-i18n="mcD4">Responsive down to 320 px, light and dark themes, ARIA labels, keyboard focus and reduced-motion support.</li>
+                <li data-i18n="mcD5">Runs under a strict Content-Security-Policy with no third-party requests; Web Share and Clipboard APIs for sharing results.</li>
+              </ul>
+            </details>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://matriculacero.es" rel="noopener" target="_blank" data-i18n="playIt">Play it</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/ivanc320/plate-zero" rel="noopener" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media phones">
+            <figure><img src="assets/letras-home.jpg" alt="Home screen: search by group or author, with suggestions" width="600" height="1304" loading="lazy"><figcaption data-i18n="lcCap1">Search</figcaption></figure>
+            <figure><img src="assets/letras-group.jpg" alt="A group's songs grouped by modality" width="600" height="1304" loading="lazy"><figcaption data-i18n="lcCap2">Songs by type</figcaption></figure>
+            <figure><img src="assets/letras-lyrics.jpg" alt="Lyrics screen in dark mode with the video player above the lyrics" width="600" height="1304" loading="lazy"><figcaption data-i18n="lcCap3">Lyrics + video</figcaption></figure>
+          </div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>Letras del Carnaval</h3>
+              <span class="status status-wip" data-i18n="statusWip">In progress</span>
+            </div>
+            <p data-i18n="lcSummary">A native Android app to follow the Cádiz Carnival: pick a group, play its performance and read the lyrics underneath, so you can sing along while you watch.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Java</li><li>Android</li><li>Room / SQLite</li><li>Material Components</li><li>Gradle KTS</li>
+            </ul>
+            <details>
+              <summary data-i18n="details">Details</summary>
+              <ul>
+                <li data-i18n="lcD1">Search performances by group name or author, and browse songs grouped by modality: Presentación, Pasodoble, Cuplé, Popurrí.</li>
+                <li data-i18n="lcD2">Lyrics screen with the embedded YouTube player above independently scrolling text.</li>
+                <li data-i18n="lcD3">Offline catalogue: bundled JSON seeded into a Room database on first launch, with a one-to-many model of performances and songs.</li>
+                <li data-i18n="lcD4">Data tooling: a converter turns spreadsheet workbooks into the catalogue format and avoids duplicate songs.</li>
+              </ul>
+            </details>
+            <div class="project-links">
+              <a class="btn btn-ghost btn-sm" href="https://github.com/ivanc320/letras-del-carnaval" rel="noopener" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="skillsEyebrow">Technical stack</p>
+        <h2 data-i18n="skillsTitle">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 data-i18n="skLang">Languages &amp; frameworks</h3>
+            <ul class="tags"><li>Java (8–25)</li><li>Spring Boot 4</li><li>Python</li><li>Scala</li><li>Apache Spark</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skArch">Architecture &amp; messaging</h3>
+            <ul class="tags"><li>Microservices</li><li data-i18n="skEda">Event-driven architecture</li><li>Kafka</li><li>Solace</li><li>Resilience4j</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skApi">APIs &amp; integration</h3>
+            <ul class="tags"><li>REST</li><li>gRPC</li><li>Protobuf</li><li>SOAP</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skOps">Cloud &amp; DevOps</h3>
+            <ul class="tags"><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>Helm</li><li>Istio</li><li>ArgoCD</li><li>GitLab CI</li><li>Jenkins</li><li>Maven</li><li>Git</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skDb">Databases &amp; caching</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>Oracle</li><li>MySQL</li><li>MongoDB</li><li>Couchbase</li><li>Memcached</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skObs">Observability</h3>
+            <ul class="tags"><li>OpenTelemetry</li><li>Prometheus</li><li>Grafana</li><li>Splunk</li><li>Elastic</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-i18n="skSide">Web &amp; mobile (side projects)</h3>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Android</li><li>Room / SQLite</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHING -->
+    <section id="teaching" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow" data-i18n="teachEyebrow">Sharing knowledge</p>
+        <h2 data-i18n="teachTitle">Teaching</h2>
+        <article class="card teach-card">
+          <div class="teach-head">
+            <div>
+              <h3 data-i18n="teachRole">Big Data Processing instructor</h3>
+              <p class="company" data-i18n="teachOrg">KeepCoding · Big Data, AI &amp; ML Bootcamp</p>
+            </div>
+            <span class="date-pill" data-i18n="expKcDate">Nov 2025 – Present</span>
+          </div>
+          <p data-i18n="teachIntro">A two-week module, once per semester, for students who range from complete beginners to working developers. I take them from setting up their first project in IntelliJ to working Spark data pipelines.</p>
+          <div class="teach-weeks">
+            <div>
+              <h4 data-i18n="teachW1">Week 1 · Scala</h4>
+              <p data-i18n="teachW1Text">IDE, sbt and JDK setup, core language features, objects, case classes and collection functions.</p>
+            </div>
+            <div>
+              <h4 data-i18n="teachW2">Week 2 · Apache Spark</h4>
+              <p data-i18n="teachW2Text">Loading files, ETL transformations, RDDs vs DataFrames, and Spark SQL functions for extraction and reporting.</p>
+            </div>
+          </div>
+          <p data-i18n="teachMaterial">I designed and maintain the course material: a hands-on repository with six sessions, exercises and a final exam, all checked with ScalaTest unit tests.</p>
+          <ul class="tags"><li>Scala 2.13</li><li>Apache Spark 3.5</li><li>Spark SQL</li><li>sbt</li><li>ScalaTest</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <p class="eyebrow" data-i18n="eduEyebrow">Academic background</p>
+        <h2 data-i18n="eduTitle">Education</h2>
+        <div class="edu-grid">
+          <article class="card">
+            <span class="date-pill">2017 – 2019</span>
+            <h3 data-i18n="eduMaster">Master's Degree in Informatics Applied to Mobile Technologies</h3>
+            <p class="company" data-i18n="eduMasterOrg">University of Málaga (INFTEL), Spain</p>
+          </article>
+          <article class="card">
+            <span class="date-pill">2012 – 2017</span>
+            <h3 data-i18n="eduBachelor">Bachelor's Degree in Computer Science</h3>
+            <p class="company" data-i18n="eduBachelorOrg">ETS de Ingeniería Informática, University of Málaga, Spain</p>
+            <p data-i18n="eduErasmus">Erasmus year at Brno University of Technology, Czech Republic (2016 – 2017).</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="langTitle">Languages</h3>
+            <ul class="plain">
+              <li><strong data-i18n="langEs">Spanish</strong> · <span data-i18n="native">Native</span></li>
+              <li><strong data-i18n="langEn">English</strong> · C1</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <p class="eyebrow" data-i18n="contactEyebrow">Let's talk</p>
+        <h2 data-i18n="contactTitle">Get in touch</h2>
+        <p class="section-intro" data-i18n="contactIntro">The best way to reach me is a message on LinkedIn. My contact details are also in my CV.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/ivancorbachofuerte/" rel="noopener" target="_blank">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/ivanc320" rel="noopener" target="_blank">GitHub</a>
+          <a class="btn btn-ghost" href="assets/cv-ivan-corbacho.pdf" download data-i18n="heroCta2">Download CV</a>
+        </div>
+        <p class="muted" data-i18n="basedIn">Based in Spain · Working in Gibraltar</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Ivan Corbacho Fuerte</strong> · <span data-i18n="footerTag">Backend engineer building real-time systems.</span></p>
+      <p class="muted">© <span class="year">2026</span></p>
+    </div>
+  </footer>
+</body>
+</html>

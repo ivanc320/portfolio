@@ -1,0 +1,12 @@
+html, body { margin: 0; }
+body { width: 1200px; height: 630px; background: #16120f; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; }
+.og {
+  box-sizing: border-box; width: 1200px; height: 630px; padding: 80px 96px;
+  display: flex; align-items: center; gap: 64px;
+  background: radial-gradient(circle at 85% 15%, #3a261b 0, #16120f 60%);
+  color: #f1e9df; border-bottom: 12px solid #e08a5c;
+}
+.kicker { margin: 0 0 12px; color: #e08a5c; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; font-size: 22px; }
+h1 { margin: 0; font-family: Georgia, serif; font-size: 72px; line-height: 1.05; }
+.role { margin: 16px 0 0; font-size: 36px; font-weight: 600; color: #f0a57d; }
+.stack { margin: 24px 0 0; font-size: 26px; color: #b3a597; }
